@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nadeer Amir — freelance web designer creating modern responsive websites for businesses.">
+<title>Nadeer Amir | Web Designer</title>
+<style>
+:root{
+  --bg:#080d19;
+  --card:#111c30;
+  --blue:#50a9ff;
+  --white:#f5f8ff;
+  --muted:#aab8cf;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--white);
+  font-family:Arial,Helvetica,sans-serif;
+}
+a{text-decoration:none;color:inherit}
+header{
+  position:sticky;top:0;z-index:10;
+  display:flex;justify-content:space-between;
+  align-items:center;gap:20px;
+  padding:22px 7%;
+  background:rgba(8,13,25,.96);
+  border-bottom:1px solid #26334b;
+}
+.logo{font-size:23px;font-weight:800}
+.logo span,.accent{color:var(--blue)}
+nav{display:flex;gap:24px;flex-wrap:wrap}
+nav a{font-size:14px;color:var(--muted)}
+nav a:hover{color:var(--blue)}
+.hero{
+  min-height:80vh;
+  display:flex;align-items:center;
+  padding:90px 8%;
+  background:radial-gradient(
+    ellipse at 80% 40%,
+    #15345b 0%,#080d19 60%
+  );
+}
+.hero-content{max-width:780px}
+.eyebrow{
+  color:var(--blue);
+  font-size:13px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  font-weight:bold;
+}
+h1{
+  font-size:clamp(45px,7vw,86px);
+  line-height:1.08;
+  margin:20px 0;
+}
+h2{font-size:clamp(30px,4vw,45px)}
+p{color:var(--muted);line-height:1.8}
+.hero p{max-width:570px;font-size:18px}
+.btn{
+  display:inline-block;
+  padding:15px 26px;
+  margin:15px 12px 0 0;
+  background:var(--blue);
+  color:#07101f;
+  border-radius:7px;
+  font-weight:bold;
+  transition:.2s;
+}
+.btn:hover{background:#8bcbff;transform:translateY(-2px)}
+.btn-outline{
+  background:transparent;
+  border:1px solid var(--blue);
+  color:var(--blue);
+}
+.btn-outline:hover{color:#07101f}
+section{padding:85px 8%}
+.section-heading{text-align:center;margin-bottom:45px}
+.section-heading p{max-width:600px;margin:auto}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+.card{
+  background:var(--card);
+  border:1px solid #263955;
+  border-radius:14px;
+  padding:30px;
+  transition:.2s;
+}
+.card:hover{
+  border-color:var(--blue);
+  transform:translateY(-4px);
+}
+.card h3{font-size:21px}
+.card .symbol{font-size:35px}
+.price{color:var(--blue);font-size:27px;font-weight:bold}
+.project{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:35px;
+  align-items:center;
+  background:var(--card);
+  border:1px solid #263955;
+  border-radius:16px;
+  overflow:hidden;
+}
+.project img{
+  width:100%;
+  height:380px;
+  object-fit:cover;
+}
+.project-info{padding:35px}
+.tag{
+  display:inline-block;
+  background:#18395d;
+  color:#91cbff;
+  padding:8px 13px;
+  border-radius:30px;
+  font-size:12px;
+}
+.about{background:#0d1729}
+.about-inner{max-width:800px;margin:auto;text-align:center}
+.contact{
+  text-align:center;
+  background:linear-gradient(135deg,#102847,#080d19);
+}
+footer{
+  padding:30px 8%;
+  border-top:1px solid #26334b;
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+}
+@media(max-width:750px){
+  header{padding:20px 5%;flex-direction:column}
+  nav{justify-content:center;gap:15px}
+  .hero{min-height:65vh;padding:65px 6%}
+  section{padding:65px 6%}
+  .grid,.project{grid-template-columns:1fr}
+  .project img{height:240px}
+  .project-info{padding:25px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<a class="logo" href="#home">NADEER<span>.</span></a>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#work">Portfolio</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="eyebrow">Freelance Web Designer</div>
+<h1>Building Websites<br>That <span class="accent">Mean Business.</span></h1>
+<p>
+Hi, I'm Nadeer Amir. I create modern,
+responsive websites that help small businesses
+build a professional online presence.
+</p>
+<a href="#work" class="btn">VIEW MY WORK</a>
+<a href="#contact" class="btn btn-outline">WORK WITH ME</a>
+</div>
+</section>
+
+<section id="services">
+<div class="section-heading">
+<div class="eyebrow">What I Offer</div>
+<h2>My Services</h2>
+<p>Practical web solutions for growing businesses.</p>
+</div>
+<div class="grid">
+<div class="card">
+<div class="symbol">💻</div>
+<h3>Business Websites</h3>
+<p>Modern websites for restaurants, salons,
+real estate businesses and local brands.</p>
+</div>
+<div class="card">
+<div class="symbol">📱</div>
+<h3>Responsive Design</h3>
+<p>Clean layouts that adapt to mobile,
+tablet and desktop screens.</p>
+</div>
+<div class="card">
+<div class="symbol">🚀</div>
+<h3>Landing Pages</h3>
+<p>Focused promotional pages designed
+to present services and encourage inquiries.</p>
+</div>
+</div>
+</section>
+
+<section id="work">
+<div class="section-heading">
+<div class="eyebrow">Selected Work</div>
+<h2>Featured Project</h2>
+<p>A demonstration of my website design work.</p>
+</div>
+<div class="project">
+<img
+src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1000"
+alt="Elegant restaurant interior">
+<div class="project-info">
+<span class="tag">RESTAURANT WEBSITE</span>
+<h2>EMBER Restaurant</h2>
+<p>
+A premium restaurant website concept
+featuring a signature menu, elegant visuals,
+responsive design and a demonstration
+reservation form.
+</p>
+<p>
+Built using HTML, CSS and JavaScript.
+This is a fictional restaurant concept
+created for portfolio demonstration.
+</p>
+<a
+href="https://nadeeramir.github.io/ember_restaurant/"
+target="_blank"
+rel="noopener noreferrer"
+class="btn">VIEW LIVE PROJECT</a>
+</div>
+</div>
+</section>
+
+<section id="pricing">
+<div class="section-heading">
+<div class="eyebrow">Simple Starting Packages</div>
+<h2>Website Packages</h2>
+<p>Indicative starting prices. Final quotes depend on scope.</p>
+</div>
+<div class="grid">
+<div class="card">
+<h3>Starter</h3>
+<div class="price">From $100</div>
+<p>One-page business website.</p>
+<p>Mobile-friendly design.</p>
+<p>Basic contact links.</p>
+</div>
+<div class="card">
+<h3>Business</h3>
+<div class="price">From $200</div>
+<p>Up to five pages.</p>
+<p>Services and gallery sections.</p>
+<p>Contact form integration.</p>
+</div>
+<div class="card">
+<h3>Custom</h3>
+<div class="price">Request a Quote</div>
+<p>Custom design and functionality.</p>
+<p>Project-specific requirements.</p>
+<p>Scope and timeline agreed in advance.</p>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="about-inner">
+<div class="eyebrow">About Me</div>
+<h2>Hi, I'm Nadeer.</h2>
+<p>
+I'm an aspiring freelance web designer
+with a background in Information Systems.
+I focus on building clean, accessible
+and responsive websites for small businesses.
+</p>
+<p>
+My goal is to help businesses present
+their services professionally online
+through straightforward and effective design.
+</p>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="eyebrow">Let's Collaborate</div>
+<h2>Have a Project in Mind?</h2>
+<p>
+Tell me about your business and the website
+you want to create.
+</p>
+<a
+class="btn"
+href="https://github.com/nadeeramir"
+target="_blank"
+rel="noopener noreferrer">CONTACT VIA GITHUB</a>
+<p style="font-size:13px">
+You can add your business email or WhatsApp here later.
+</p>
+</section>
+</main>
+
+<footer>
+© 2026 Nadeer Amir — Web Design Portfolio.
+</footer>
+
+</body>
+</html>
